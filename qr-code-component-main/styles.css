@@ -1,0 +1,58 @@
+* {
+    box-sizing: border-box;
+}
+
+:root {
+    --white: hsl(0, 0%, 100%);
+    --slate-300: hsl(212, 45%, 89%); /* Le vrai fond de la page */
+    --slate-500: hsl(216, 15%, 48%); /* Le texte gris */
+    --slate-900: hsl(218, 44%, 22%); /* Le titre foncé */
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    background-color: var(--slate-300); /* BOOM, fond clair ! */
+    font-family: 'Outfit', sans-serif;
+    font-size: 15px;
+    
+    /* LE SECRET DU CENTRAGE GIGACHAD */
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+}
+
+.qr-section {
+    background-color: var(--white);
+    max-width: 320px; /* Taille fixe de la carte, pas 50% de l'écran bordel ! */
+    padding: 16px;
+    border-radius: 20px;
+    text-align: center;
+}
+
+.qr {
+    max-width: 100%; /* L'image s'adapte à la carte */
+    height: auto;
+    border-radius: 10px;
+}
+
+h1{
+    color:var(--slate-900);
+    padding: 15px;
+}
+.attribution{
+    position: absolute;
+    bottom: 5px;
+    width:100%;
+    font-size: 11px;
+    text-align: center;
+
+}
+p{
+    color: var(--slate-500);
+    font-size: 15px;
+    padding: 5px;
+    margin: 5px;
+}
